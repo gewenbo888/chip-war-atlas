@@ -72,11 +72,11 @@ export default function PlatformPage() {
           </h2>
           <p className="font-body text-sm md:text-base text-[var(--ink-soft)] max-w-3xl mb-8 leading-relaxed">
             {lang === "zh"
-              ? "别再被平台抽走 10%-30% 佣金和浪费数十小时踩坑：经过 180 次以上真实环境验证，18万字《现实主权》典藏版 ($29/¥99) 与 79 工具 Sovereign AI 77件套源码 ($59 对比单买 $1,663 立省 $1,604) 支持 5链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发，所以独立开发者能直接掌控现金流。"
-              : "Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, so after 180 tests we built the 180,000-word Reality Sovereignty bundle ($29) and 79-tool Sovereign AI Hub ($59 vs $1,663 — save $1,604 across 77 kits) with 0%-fee USDC/USDT, PayPal & WeChat/Alipay checkout."}
+              ? "别再被平台抽走 10%-30% 佣金和浪费数十小时踩坑：经过 30 天 180 轮实测 83 款在线工具，但是闭源套壳依然锁死利润，所以我们将 18万字《现实主权》典藏版 ($29/¥99) 与 83 工具 Sovereign AI 81件套源码 ($59 对比单买 $1,739 立省 $1,680) 接入 5链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发。"
+              : "Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, however after 30 days & 180 tests we built the 180,000-word Reality Sovereignty bundle ($29) and 83-tool Sovereign AI Hub ($59 vs $1,739 — save $1,680 across 81 kits) with 0%-fee USDC/USDT, PayPal & WeChat/Alipay checkout."}
           </p>
           <div className="grid sm:grid-cols-2 gap-px bg-[var(--rule)]">
-            <a href="https://psyverse.fun/pay?src=chip-war-atlas" target="_blank" rel="noopener noreferrer" className="bg-[var(--bg)] p-6 flex flex-col gap-2 hover:opacity-90 transition">
+            <a href="https://psyverse.fun/pay?src=chip-war-atlas&sku=master" target="_blank" rel="noopener noreferrer" className="bg-[var(--bg)] p-6 flex flex-col gap-2 hover:opacity-90 transition">
               <div className="font-mono text-[10px] uppercase tracking-wider" style={{ color: s.hue }}>
                 {lang === "zh" ? "旗舰著作 · ¥99 / $29" : "FLAGSHIP TREATISE · $29 / ¥99"}
               </div>
@@ -85,17 +85,20 @@ export default function PlatformPage() {
                 {lang === "zh" ? "94 页精排矢量 PDF + 离线交互 Web-Book + Obsidian 双链知识库。" : "94-page vector PDF + offline Web-Book + Obsidian bi-directional vault."}
               </p>
             </a>
-            <a href="https://sovereign-ai.psyverse.fun/?src=chip-war-atlas" target="_blank" rel="noopener noreferrer" className="bg-[var(--bg)] p-6 flex flex-col gap-2 hover:opacity-90 transition">
+            <a href="https://psyverse.fun/pay?src=chip-war-atlas&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="bg-[var(--bg)] p-6 flex flex-col gap-2 hover:opacity-90 transition">
               <div className="font-mono text-[10px] uppercase tracking-wider" style={{ color: s.hue2 }}>
-                {lang === "zh" ? "生产源码合辑 · $59 对比 $1,663" : "PRODUCTION BUNDLE · $59 VS $1,663"}
+                {lang === "zh" ? "生产源码合辑 · $59 对比 $1,739" : "PRODUCTION BUNDLE · $59 VS $1,739"}
               </div>
-              <h3 className="font-display italic text-xl">{lang === "zh" ? "Sovereign AI Hub（79 工具 · 77 源码包）→" : "Sovereign AI Hub (79 Tools · 77 Kits) →"}</h3>
+              <h3 className="font-display italic text-xl">{lang === "zh" ? "Sovereign AI Hub（83 工具 · 81 源码包）→" : "Sovereign AI Hub (83 Tools · 81 Kits) →"}</h3>
               <p className="font-body text-sm text-[var(--ink-soft)]">
-                {lang === "zh" ? "79 款在线 Base USDC x402 API & MCP 端点 + 77 套自托管源码包。" : "79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted kits."}
+                {lang === "zh" ? "83 款在线 Base USDC x402 API & MCP 端点 + 81 套自托管源码包。" : "83 live Base USDC x402 APIs & MCP endpoints plus 81 self-hosted kits."}
               </p>
             </a>
           </div>
           <div className="mt-5 flex flex-wrap gap-6 font-mono text-[11px] text-[var(--ink-soft)]">
+            <a href="https://sovereign-ai.psyverse.fun/?src=chip-war-atlas" target="_blank" rel="noopener noreferrer" className="hover:underline">
+              {lang === "zh" ? "83 款在线 MCP/x402 工具 ↗" : "83 Live MCP/x402 Tools ↗"}
+            </a>
             <a href="https://ai-for-money.psyverse.fun/?src=chip-war-atlas" target="_blank" rel="noopener noreferrer" className="hover:underline">
               {lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}
             </a>
