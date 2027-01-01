@@ -72,8 +72,8 @@ export default function PlatformPage() {
           </h2>
           <p className="font-body text-sm md:text-base text-[var(--ink-soft)] max-w-3xl mb-8 leading-relaxed">
             {lang === "zh"
-              ? "别再被平台抽走 10%-30% 佣金和浪费数十小时踩坑：经过 30 天 180 轮实测 83 款在线工具，但是闭源套壳依然锁死利润，所以我们将 18万字《现实主权》典藏版 ($29/¥99) 与 83 工具 Sovereign AI 81件套源码 ($59 对比单买 $1,739 立省 $1,680) 接入 5链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发。"
-              : "Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, however after 30 days & 180 tests we built the 180,000-word Reality Sovereignty bundle ($29) and 83-tool Sovereign AI Hub ($59 vs $1,739 — save $1,680 across 81 kits) with 0%-fee USDC/USDT, PayPal & WeChat/Alipay checkout."}
+              ? "别再被平台抽走 10%-30% 佣金和浪费数十小时踩坑：经过 30 天 180 轮实测 131 款在线工具，但是闭源套壳依然锁死利润，所以我们将 18万字《现实主权》典藏版 ($29/¥99) 与 131 工具 Sovereign AI 81件套源码 ($59 对比单买 $2,651 立省 $2,592) 接入 5链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发。"
+              : "Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, however after 30 days & 180 tests we built the 180,000-word Reality Sovereignty bundle ($29) and 131-tool Sovereign AI Hub ($59 vs $2,651 — save $2,592 across 129 kits) with 0%-fee USDC/USDT, PayPal & WeChat/Alipay checkout."}
           </p>
           <div className="grid sm:grid-cols-2 gap-px bg-[var(--rule)]">
             <a href="https://psyverse.fun/pay?src=chip-war-atlas&sku=master" target="_blank" rel="noopener noreferrer" className="bg-[var(--bg)] p-6 flex flex-col gap-2 hover:opacity-90 transition">
@@ -87,21 +87,22 @@ export default function PlatformPage() {
             </a>
             <a href="https://psyverse.fun/pay?src=chip-war-atlas&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="bg-[var(--bg)] p-6 flex flex-col gap-2 hover:opacity-90 transition">
               <div className="font-mono text-[10px] uppercase tracking-wider" style={{ color: s.hue2 }}>
-                {lang === "zh" ? "生产源码合辑 · $59 对比 $1,739" : "PRODUCTION BUNDLE · $59 VS $1,739"}
+                {lang === "zh" ? "生产源码合辑 · $59 对比 $2,651" : "PRODUCTION BUNDLE · $59 VS $2,651"}
               </div>
-              <h3 className="font-display italic text-xl">{lang === "zh" ? "Sovereign AI Hub（83 工具 · 81 源码包）→" : "Sovereign AI Hub (83 Tools · 81 Kits) →"}</h3>
+              <h3 className="font-display italic text-xl">{lang === "zh" ? "Sovereign AI Hub（131 工具 · 129 源码包）→" : "Sovereign AI Hub (131 Tools · 129 Kits) →"}</h3>
               <p className="font-body text-sm text-[var(--ink-soft)]">
-                {lang === "zh" ? "83 款在线 Base USDC x402 API & MCP 端点 + 81 套自托管源码包。" : "83 live Base USDC x402 APIs & MCP endpoints plus 81 self-hosted kits."}
+                {lang === "zh" ? "131 款在线 Base USDC x402 API & MCP 端点 + 129 套自托管源码包。" : "131 live Base USDC x402 APIs & MCP endpoints plus 129 self-hosted kits."}
               </p>
             </a>
           </div>
           <div className="mt-5 flex flex-wrap gap-6 font-mono text-[11px] text-[var(--ink-soft)]">
             <a href="https://sovereign-ai.psyverse.fun/?src=chip-war-atlas" target="_blank" rel="noopener noreferrer" className="hover:underline">
-              {lang === "zh" ? "83 款在线 MCP/x402 工具 ↗" : "83 Live MCP/x402 Tools ↗"}
+              {lang === "zh" ? "131 款在线 MCP/x402 工具 ↗" : "131 Live MCP/x402 Tools ↗"}
             </a>
             <a href="https://ai-for-money.psyverse.fun/?src=chip-war-atlas" target="_blank" rel="noopener noreferrer" className="hover:underline">
               {lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}
             </a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=chip-war-atlas&tier=starter#bundle-checkout" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">$9 Top-5 Starter Pack →</a>
             <a href="https://psyverse.fun/payment?src=chip-war-atlas" target="_blank" rel="noopener noreferrer" className="hover:underline">
               {lang === "zh" ? "官方收款通道（微信 · 支付宝 · USDC · PayPal）↗" : "Official Settlement (WeChat · Alipay · USDC · PayPal) ↗"}
             </a>
